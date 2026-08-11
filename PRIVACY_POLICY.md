@@ -4,23 +4,17 @@
 
 **Last updated:** August 11, 2026
 
-> **Before publishing this policy for a service:** replace every item in `[square brackets]`, list the service in Section 2, and remove any processing category that the service does not use. This template is not legal advice; obtain advice appropriate to your business, locations, and data practices.
-
 ## 1. Who we are
 
-[Legal name or trading name] ("we," "us," or "our") operates the websites, applications, and related services listed below (collectively, the "Services"). This policy explains how we handle personal information when you use a Service.
+Qwik.tools ("we," "us," or "our") operates websites, applications, and related services that we make available under Qwik.tools or publish as Qwik.tools (collectively, the "Services"). This policy explains how we handle personal information when you use any Service.
 
-**Privacy contact:** [privacy email address or privacy-request web form URL]
-
-**Postal address (if applicable):** [business mailing address]
+**Privacy contact:** privacy@qwik.tools
 
 ## 2. Services covered by this policy
 
-This policy applies only to the following Services:
+This policy applies to every website, application, and related service that Qwik.tools makes available or publishes, including future Services. Individual Services do not need to be named here.
 
-- [Service name — website URL, iOS App Store URL, or Google Play URL]
-
-A Service may provide a short supplemental notice where its practices differ from this policy. That supplemental notice controls for that Service. Do not link a product to this policy until it is listed here and its actual data practices have been checked against it.
+A Service may provide a short supplemental notice where its practices differ from this policy. That supplemental notice controls for that Service.
 
 ## 3. Information we collect
 
@@ -31,7 +25,7 @@ Depending on the Service and the features you use, we may collect:
 - **Device and usage information:** IP address, browser or device type, operating system, app version, identifiers, language, pages or screens viewed, interactions, crash reports, and approximate location inferred from IP address.
 - **Information from third parties:** information from sign-in providers, payment processors, analytics providers, fraud-prevention providers, and public sources, when you choose to use or interact with them.
 
-We do not knowingly collect information that a Service does not need for the purposes below. Before publishing, remove categories that are not collected by the covered Services.
+We do not knowingly collect information that a Service does not need for the purposes below. A Service that does not collect a category of information does not collect it merely because it is described in this policy.
 
 ## 4. How we use information
 
@@ -92,4 +86,4 @@ We may update this policy as our practices or legal requirements change. We will
 
 ## 13. Contact us
 
-For questions or requests about privacy, contact: **[privacy email address or privacy-request web form URL]**.
+For questions or requests about privacy, contact: **privacy@qwik.tools**.
